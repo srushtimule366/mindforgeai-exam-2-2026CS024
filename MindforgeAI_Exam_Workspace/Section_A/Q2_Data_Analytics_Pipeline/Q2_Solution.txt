@@ -1,0 +1,31 @@
+START
+  INPUT: Read 'week_2_3_exam_student_signals.csv' into data_table
+
+  PROCESS: Data Validation
+  IF missing values exist in data_table THEN
+      Fill missing numerical values with column means OR drop rows
+  END IF
+
+  PROCESS: Analytics Calculation
+  FOR EACH student IN data_table:
+      score = calculate_score(student.attendance, student.tasks, student.assignment, student.lab)
+      
+      IF score < 40 THEN
+          student.band = "Support"
+      ELSE IF score < 70 THEN
+          student.band = "Developing"
+      ELSE IF score < 90 THEN
+          student.band = "Strong"
+      ELSE
+          student.band = "Excellent"
+      END IF
+  END FOR
+
+  PROCESS: Insight Generation
+  insight_1 = Calculate average score grouped by department
+  insight_2 = Find student with the highest total score
+  insight_3 = Filter and list students where band == "Support"
+
+  OUTPUT: 
+  Print insight_1, insight_2, insight_3
+END

@@ -1,0 +1,12 @@
+Q1. Workspace Architecture Map
+Workflow Description:
+
+1.Local Development (VS Code & Local Jupyter): I use VS Code as my primary IDE. I run a local Jupyter server to write, test, and debug my Python code (Section C, D) efficiently without internet latency.
+
+2.Cloud Backup & Execution (Google Colab): Once the notebook is stable locally, I upload it to Google Colab to ensure it runs correctly in a cloud environment and to generate a shareable link.
+
+3.Version Control (GitHub): I initialize a Git repository locally, commit my scripts, data, and notebooks, and push them to a remote GitHub repository. This acts as my code portfolio and version history.
+
+4.Asset Storage (Google Drive): I scan my handwritten pages (Sections A & B) using a scanner app and upload the resulting PDF to a dedicated Google Drive folder along with any output screenshots.
+
+5.Final Portal Submission: Finally, I gather the GitHub repository URL, the Google Drive shareable link (for the PDF), and the Colab link, and submit them to the MindforgeAI exam portal with brief explanations for each link.
